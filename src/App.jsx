@@ -1,11 +1,10 @@
 import "./App.css"
-import Navbar from "./components/Navbar/Navbar"
-import Middlenav from "./components/middlenav"
-import OptionSelect from "./components/OptionSelect"
+import Navbar from "./components/Navbar/Navbar";
 import Circularbar from "./components/circularbar"
 import Displayamount from "./components/Displayamount"
 import Horizontalbar from "./components/Horizontalbar"
 import { useSelector } from "react-redux"
+import Middlenav from "./components/Middlenav";
 
 function App() {
   const amounts = useSelector((state) => (state.display.amounts))
