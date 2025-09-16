@@ -1,6 +1,5 @@
 import React from "react";
 import Navbtn from "./Navbtn";
-import OptionSelect from "../OptionSelect";
 
 const Navbar = () => {
   return (

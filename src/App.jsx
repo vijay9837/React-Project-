@@ -1,6 +1,6 @@
 import "./App.css"
 import Navbar from "./components/Navbar/Navbar";
-import Circularbar from "./components/circularbar"
+import Circularbar from "./components/Circularbar"
 import Displayamount from "./components/Displayamount"
 import Horizontalbar from "./components/Horizontalbar"
 import { useSelector } from "react-redux"
